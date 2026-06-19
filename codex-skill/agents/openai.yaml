@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ossify Codex"
+  short_description: "将个人项目整理为适合 GitHub 发布的开源仓库"
+  default_prompt: "Use $ossify-codex to audit this project for open-source release readiness and generate the missing GitHub-facing files."

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "ossify-tools"
+version = "0.2.0"
+description = "AI-powered open-source release engineering toolkit"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.28",
+]
+
+[project.optional-dependencies]
+logo = ["requests>=2.28"]
+
+[project.scripts]
+ossify-audit = "github_assistant.audit:main"
+ossify-badges = "github_assistant.badges:main"
+ossify-check = "github_assistant.git_check:main"
+ossify-logo = "github_assistant.logo_gen:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

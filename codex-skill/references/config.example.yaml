@@ -1,0 +1,37 @@
+# ── Ossify Configuration ──────────────────────────────────────────────────
+# Copy this to .ossify.yaml in your project root and fill in the values.
+# The ossify agent reads this file in Phase 0.  Any field left blank
+# will be asked interactively, all at once, before any file is touched.
+
+# Your GitHub username (detected from git config if omitted)
+github_user: ""
+
+# License for the project (MIT | Apache-2.0 | GPL-3.0)
+license: MIT
+
+# One-line project description (used in README and social preview)
+description: ""
+
+# ── Logo generation (optional — skip this section to use no logo) ────────
+logo:
+  # Backend: "dalle" (OpenAI DALL-E 3) or "gemini" (Google Imagen)
+  api: ""
+  # API key — or set IMAGE_API_KEY in your environment
+  api_key: ""
+  # Custom API base URL for relays / proxies (omit for official OpenAI)
+  base_url: "https://api.openai.com"
+  # Model name — use "dall-e-3" for official, or whatever your relay supports
+  model: "dall-e-3"
+  # Visual style: minimal-tech | gradient-geometric | abstract-data | network-graph | clean-symbol
+  style: minimal-tech
+
+# ── Badges (auto-detected from project; add extras here) ──────────────────
+badges:
+  custom: []
+  # Example:
+  # custom:
+  #   - ["Custom Label", "value", "blue"]
+
+# ── Target platforms (auto-detected from code) ────────────────────────────
+# delivery:
+#   - feishu

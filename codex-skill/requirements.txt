@@ -1,0 +1,5 @@
+# Core — needed for logo_gen.py (DALL-E / Gemini API calls)
+requests>=2.28
+
+# Optional — for audit.py PDF/docstring scanning (not required for basic audit)
+# pypdf>=3.0
